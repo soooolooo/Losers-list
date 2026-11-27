@@ -15587,6 +15587,26 @@
 				"time": 1794325187
 			},
 			"steamid": "[U:1:1517997533]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Ima",
+				"time": 1794747377
+			},
+			"steamid": "[U:1:732063209]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "vesteldgd",
+				"time": 1794048140
+			},
+			"steamid": "[U:1:783565777]"
 		}
 	]
 }
